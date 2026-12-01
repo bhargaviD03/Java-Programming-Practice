@@ -42,8 +42,8 @@ public class interviewPractice {
 	
 	public static void main(String[] args) {
 		interviewPractice I = new interviewPractice();
-//			I.EvenOrOdd();
-//			I.Multable();
+			I.EvenOrOdd();
+			I.Multable();
 			I.Factorial();
 	}
 

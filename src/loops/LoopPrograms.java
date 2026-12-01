@@ -284,28 +284,28 @@ public class LoopPrograms {
 	}
 	public static void main(String[] args) {
 		LoopPrograms L = new LoopPrograms();
-//		L.sumOfDigits();
-//		L.countDigit();
-//		L.Factors();
-//		L.countFactors();
-//		L.prime();
-//		L.primecount();
-//		L.primeBetween(2, 40);
-//		L.firstNprimecount(5);
-//		L.firstNprime(5);
-//		L.primebetween(10, 20);
-//		L.GCD(12, 18);
-//		L.CommonFactorsofNandM(8,12);
-//		L.CommonFactorsofNandMuptoinputa(3,4);
-//		L.EuclideanAlgorithm(12,18);
-//		L.LCM(10,20);
-//		L.LCF(15,30);
-//		L.LCFexlcuding1and2(10,20);
-//		L.naturalNumDesc(10);
-//		L.EvenNumDesc(10);
-//		L.Mulof3and5NumDesc(100);
-//		L.Mulof3and5tillN(20);
-//		L.SumEvenDigits();
+		L.sumOfDigits();
+		L.countDigit();
+		L.Factors();
+		L.countFactors();
+		L.prime();
+		L.primecount();
+		L.primeBetween(2, 40);
+		L.firstNprimecount(5);
+		L.firstNprime(5);
+		L.primebetween(10, 20);
+		L.GCD(12, 18);
+		L.CommonFactorsofNandM(8,12);
+		L.CommonFactorsofNandMuptoinputa(3,4);
+		L.EuclideanAlgorithm(12,18);
+		L.LCM(10,20);
+		L.LCF(15,30);
+		L.LCFexlcuding1and2(10,20);
+		L.naturalNumDesc(10);
+		L.EvenNumDesc(10);
+		L.Mulof3and5NumDesc(100);
+		L.Mulof3and5tillN(20);
+		L.SumEvenDigits();
 		L.palindrome();
 	}
 
