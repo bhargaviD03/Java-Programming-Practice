@@ -1,9 +1,7 @@
-
 package loops;
-
 import java.util.Scanner;
 
-public class LoopPrograms {
+public class LoopPrograms{
 	Scanner sc = new Scanner(System.in);
 	public void sumOfDigits(){
 		System.out.println("Enter the input:");
@@ -231,6 +229,7 @@ public class LoopPrograms {
 			}
 		}
 	}
+	
 	public void Mulof3and5NumDesc(int m) {
 		for(int i=m;i>=1;i--) {
 			if(i%3==0 && i%5==0) {
@@ -261,8 +260,7 @@ public class LoopPrograms {
 			}
 			n=n/10;
 		}
-		System.out.println(sum);
-		
+		System.out.println(sum);	
 	}
 	
 	public void palindrome() {
@@ -282,6 +280,8 @@ public class LoopPrograms {
 			System.out.println("Not a Palindrome");
 		}
 	}
+	
+	
 	public static void main(String[] args) {
 		LoopPrograms L = new LoopPrograms();
 		L.sumOfDigits();
@@ -308,5 +308,4 @@ public class LoopPrograms {
 		L.SumEvenDigits();
 		L.palindrome();
 	}
-
 }

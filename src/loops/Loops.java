@@ -150,7 +150,6 @@ public class Loops {
 		L.countfactors();
 		L.prime();
 		}
-
 }
 
 

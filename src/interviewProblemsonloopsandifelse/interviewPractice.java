@@ -1,5 +1,4 @@
 package interviewProblemsonloopsandifelse;
-
 import java.util.Scanner;
 
 public class interviewPractice {
