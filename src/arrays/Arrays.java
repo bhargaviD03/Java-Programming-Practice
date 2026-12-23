@@ -88,11 +88,11 @@ public class Arrays {
 	}
 	public static void main(String[] args) {		
 		Arrays a = new Arrays();
-//		a.displayArray();
-//		a.displayArrayReverseOrder();
-//		a.ArrayAtEvenindex();
-//		a.ArrayAtOddindex();
+		a.displayArray();
+		a.displayArrayReverseOrder();
+		a.ArrayAtEvenindex();
+		a.ArrayAtOddindex();
 		a.EvenElementsArray();
-//		a.average();
+		a.average();
 	}
 }
